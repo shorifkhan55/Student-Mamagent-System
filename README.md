@@ -1,1 +1,1 @@
-# Student-Mamagent-System
+# Student-Management-System
